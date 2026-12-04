@@ -1,5 +1,7 @@
-# Screenshots
 
-Add a screenshot of the program running here after you test it on your device or computer.
+# Project Screenshots
 
-Suggested filename: `calculator-output.png`
+This folder contains screenshots demonstrating the
+Material Strength Calculator program.
+
+Screenshots will be added after testing the program.
