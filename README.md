@@ -118,7 +118,9 @@ material-strength-calculator/
 
 ## Author
 
-Add your name and GitHub profile here.
+**Veeramani M**
+
+GitHub: https://github.com/v10105728-mech
 
 ## License
 
