@@ -1,0 +1,16 @@
+Illustrative test case
+
+Input:
+Material: Steel (illustrative input)
+Diameter: 10 mm
+Original length: 100 mm
+Applied force: 10000 N
+Elongation: 0.05 mm
+
+Expected output:
+Cross-sectional area: 78.540 mm^2
+Engineering stress: 127.324 MPa
+Engineering strain: 0.000500
+Apparent Young's modulus: 254647.9 MPa
+
+Note: These are sample calculations, not certified experimental material properties.
