@@ -72,7 +72,7 @@ These are illustrative inputs and calculated outputs, not certified experimental
 - `if`, `elif`, `else`, and `while`
 - User-defined functions and return values
 - Strings and formatted output
-- Lists, tuples (unit conventions can be extended), and dictionaries
+- Lists and dictionaries
 - File writing with `with open()`
 - Exception handling with `try` and `except`
 
