@@ -86,15 +86,15 @@ This is an educational calculator, not a substitute for a calibrated testing mac
 
 ```text
 material-strength-calculator/
-├── material_strength_calculator.py
-├── README.md
-├── requirements.txt
 ├── .gitignore
 ├── LICENSE
+├── README.md
+├── material_strength_calculator.py
+├── requirements.txt
 ├── docs/
 │   ├── project-report.md
 │   └── flowchart.md
-├── sample_data/
+├── examples/
 │   └── sample_input_output.txt
 └── screenshots/
     └── README.md
